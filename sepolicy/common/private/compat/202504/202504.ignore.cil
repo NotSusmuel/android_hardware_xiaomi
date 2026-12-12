@@ -1,0 +1,6 @@
+;; Xiaomi public types added to system_ext policy without 202504 analogue
+(typeattributeset new_objects
+  ( new_objects
+    sysfs_backlight
+    vendor_hal_xiaomi_mlipay_hwservice
+    vendor_hal_xiaomi_motor_hwservice))
